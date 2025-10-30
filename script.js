@@ -1,0 +1,223 @@
+const color1 = document.querySelector('.color1');
+const color2 = document.querySelector('.color2');
+const color3 = document.querySelector('.color3');
+const color4 = document.querySelector('.color4');
+const color5 = document.querySelector('.color5');
+const h2 = document.querySelector('.h2');
+const login = document.querySelector('.login');
+const body  = document.querySelector('.body');
+
+color1.addEventListener('click',()=>{
+    //sous titre
+    h2.classList.add("h2_color1");
+    if(h2.classList.contains("h2_color2")){
+        h2.classList.remove("h2_color2");
+    }
+    if(h2.classList.contains("h2_color3")){
+        h2.classList.remove("h2_color3");
+    }
+    if(h2.classList.contains("h2_color4")){
+        h2.classList.remove("h2_color4");
+    }
+    if(h2.classList.contains("h2_color5")){
+        h2.classList.remove("h2_color5");
+    }
+
+
+    //boutton
+    login.classList.add("login1");
+    if(login.classList.contains("login2")){
+        login.classList.remove("login2");
+    }
+    if(login.classList.contains("login3")){
+        login.classList.remove("login3");
+    }
+    if(login.classList.contains("login4")){
+        login.classList.remove("login4");
+    }
+    if(login.classList.contains("login5")){
+        login.classList.remove("login5");
+    }
+
+    //arriere plan
+    body.classList.add("body1");
+    if(body.classList.contains("body2")){
+        body.classList.remove("body2");
+    }
+    if(body.classList.contains("body3")){
+        body.classList.remove("body3");
+    }
+    if(body.classList.contains("body4")){
+        body.classList.remove("body4");
+    }
+    if(body.classList.contains("body5")){
+        body.classList.remove("body5");
+    }
+})
+color2.addEventListener('click',()=>{
+    h2.classList.add("h2_color2");
+    if(h2.classList.contains("h2_color1")){
+        h2.classList.remove("h2_color1");
+    }
+    if(h2.classList.contains("h2_color3")){
+        h2.classList.remove("h2_color3");
+    }
+    if(h2.classList.contains("h2_color4")){
+        h2.classList.remove("h2_color4");
+    }
+    if(h2.classList.contains("h2_color5")){
+        h2.classList.remove("h2_color5");
+    }
+    login.classList.add("login2");
+    if(login.classList.contains("login1")){
+        login.classList.remove("login1");
+    }
+    if(login.classList.contains("login3")){
+        login.classList.remove("login3");
+    }
+    if(login.classList.contains("login4")){
+        login.classList.remove("login4");
+    }
+    if(login.classList.contains("login5")){
+        login.classList.remove("login5");
+    }
+        body.classList.add("body2");
+    if(body.classList.contains("body1")){
+        body.classList.remove("body1");
+    }
+    if(body.classList.contains("body3")){
+        body.classList.remove("body3");
+    }
+    if(body.classList.contains("body4")){
+        body.classList.remove("body4");
+    }
+    if(body.classList.contains("body5")){
+        body.classList.remove("body5");
+    }
+})
+color3.addEventListener('click',()=>{
+    h2.classList.add("h2_color3");
+    if(h2.classList.contains("h2_color2")){
+        h2.classList.remove("h2_color2");
+    }
+    if(h2.classList.contains("h2_color1")){
+        h2.classList.remove("h2_color1");
+    }
+    if(h2.classList.contains("h2_color4")){
+        h2.classList.remove("h2_color4");
+    }
+    if(h2.classList.contains("h2_color5")){
+        h2.classList.remove("h2_color5");
+    }
+    login.classList.add("login3");
+    if(login.classList.contains("login2")){
+        login.classList.remove("login2");
+    }
+    if(login.classList.contains("login1")){
+        login.classList.remove("login1");
+    }
+    if(login.classList.contains("login4")){
+        login.classList.remove("login4");
+    }
+    if(login.classList.contains("login5")){
+        login.classList.remove("login5");
+    }
+    body.classList.add("body3");
+    if(body.classList.contains("body2")){
+        body.classList.remove("body2");
+    }
+    if(body.classList.contains("body1")){
+        body.classList.remove("body1");
+    }
+    if(body.classList.contains("body4")){
+        body.classList.remove("body4");
+    }
+    if(body.classList.contains("body5")){
+        body.classList.remove("body5");
+    }
+})
+color4.addEventListener('click',()=>{
+    h2.classList.add("h2_color4");
+    if(h2.classList.contains("h2_color2")){
+        h2.classList.remove("h2_color2");
+    }
+    if(h2.classList.contains("h2_color3")){
+        h2.classList.remove("h2_color3");
+    }
+    if(h2.classList.contains("h2_color1")){
+        h2.classList.remove("h2_color1");
+    }
+    if(h2.classList.contains("h2_color5")){
+        h2.classList.remove("h2_color5");
+    }
+    login.classList.add("login4");
+    if(login.classList.contains("login2")){
+        login.classList.remove("login2");
+    }
+    if(login.classList.contains("login3")){
+        login.classList.remove("login3");
+    }
+    if(login.classList.contains("login1")){
+        login.classList.remove("login1");
+    }
+    if(login.classList.contains("login5")){
+        login.classList.remove("login5");
+    }
+    body.classList.add("body4");
+    if(body.classList.contains("body2")){
+        body.classList.remove("body2");
+    }
+    if(body.classList.contains("body3")){
+        body.classList.remove("body3");
+    }
+    if(body.classList.contains("body1")){
+        body.classList.remove("body1");
+    }
+    if(body.classList.contains("body5")){
+        body.classList.remove("body5");
+    }
+})
+color5.addEventListener('click',()=>{
+    h2.classList.add("h2_color5");
+    if(h2.classList.contains("h2_color2")){
+        h2.classList.remove("h2_color2");
+    }
+    if(h2.classList.contains("h2_color3")){
+        h2.classList.remove("h2_color3");
+    }
+    if(h2.classList.contains("h2_color4")){
+        h2.classList.remove("h2_color4");
+    }
+    if(h2.classList.contains("h2_color1")){
+        h2.classList.remove("h2_color1");
+    }
+    login.classList.add("login5");
+    if(login.classList.contains("login2")){
+        login.classList.remove("login2");
+    }
+    if(login.classList.contains("login3")){
+        login.classList.remove("login3");
+    }
+    if(login.classList.contains("login4")){
+        login.classList.remove("login4");
+    }
+    if(login.classList.contains("login1")){
+        login.classList.remove("login1");
+    }
+    body.classList.add("body5");
+    if(body.classList.contains("body2")){
+        body.classList.remove("body2");
+    }
+    if(body.classList.contains("body3")){
+        body.classList.remove("body3");
+    }
+    if(body.classList.contains("body4")){
+        body.classList.remove("body4");
+    }
+    if(body.classList.contains("body1")){
+        body.classList.remove("body1");
+    }
+})
+
+
+
